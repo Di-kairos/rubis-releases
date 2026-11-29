@@ -6,6 +6,23 @@
     <description>Rubis Music release feed</description>
     <language>en</language>
     <item>
+      <title>0.11.8</title>
+      <pubDate>Sun, 29 Nov 2026 09:10:52 +0200</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>0.11.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul>
+          <li>A compilation in one folder shows as one album, even when its files carry no Album Artist or Compilation tag. Rescan once to merge albums that were already split.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.8/RubisMusic-0.11.8.dmg"
+        sparkle:edSignature="zh4rRi7527ariMtHjFxprZZgWaHze0WKq7Qr7hdeGir0qw7CuiGBsMx3XegZWzMbHbZtw+iU5Bl9l3aUtt/0DA=="
+        length="12619641"
+        type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.11.7</title>
       <pubDate>Sun, 29 Nov 2026 08:59:04 +0200</pubDate>
       <sparkle:version>38</sparkle:version>
