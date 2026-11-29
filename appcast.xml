@@ -6,6 +6,24 @@
     <description>Rubis Music release feed</description>
     <language>en</language>
     <item>
+      <title>0.11.7</title>
+      <pubDate>Sun, 29 Nov 2026 08:59:04 +0200</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.11.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul>
+          <li>Space plays and pauses right after launch, even while the cursor sits in the empty search field.</li>
+          <li>A click anywhere inside the search field focuses it, not only a click on the text.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.7/RubisMusic-0.11.7.dmg"
+        sparkle:edSignature="JiLNZub7lPkniMIzeR/vL4Hn4vVff1lanMySaBnAbKM2IoJkl36s1mLQdQxPW4uotQuPqSdyao144mFtWOJ+AQ=="
+        length="12874036"
+        type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.11.6</title>
       <pubDate>Mon, 23 Nov 2026 08:07:24 +0200</pubDate>
       <sparkle:version>37</sparkle:version>
