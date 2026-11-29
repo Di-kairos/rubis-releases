@@ -6,6 +6,30 @@
     <description>Rubis Music release feed</description>
     <language>en</language>
     <item>
+      <title>0.11.9</title>
+      <pubDate>Sun, 29 Nov 2026 21:42:02 +0200</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>0.11.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul>
+          <li>A CUE sheet that does not match its file no longer hides the track: it keeps its place in playlists.</li>
+          <li>A disc rip moved to another source no longer turns into one whole-disc track in playlists.</li>
+          <li>Merging a compilation folder never rewrites an artist's own album.</li>
+          <li>Changing a server's address or account now asks before replacing it, so the old catalog does not mix with the new one.</li>
+          <li>The bit-perfect badge stays off whenever the samples are changed on the way (32-bit integer files, outputs narrower than the file).</li>
+          <li>DSD over DoP is refused, with an explanation, on a DAC that did not take a 24-bit format.</li>
+          <li>Editing the queue right at a gapless transition no longer plays a track twice.</li>
+          <li>Stopping while playback is starting no longer leaves the DAC locked.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.9/RubisMusic-0.11.9.dmg"
+        sparkle:edSignature="0xP2MJ2OTtgSGdbbzl1tAt4Ps8aqNeZ03Uaf5ELhrZqxV2J/C/kPV369D42SYzdJacyznQrWi6VbSdRCTCg0Cg=="
+        length="12644245"
+        type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.11.8</title>
       <pubDate>Sun, 29 Nov 2026 09:10:52 +0200</pubDate>
       <sparkle:version>39</sparkle:version>
