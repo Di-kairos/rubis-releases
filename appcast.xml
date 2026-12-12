@@ -6,6 +6,27 @@
     <description>Rubis Music release feed</description>
     <language>en</language>
     <item>
+      <title>0.11.10</title>
+      <pubDate>Sat, 12 Dec 2026 17:14:55 +0200</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.11.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul>
+          <li>Stop (⌘.) stops playback and releases the DAC.</li>
+          <li>DSD128 and higher without DoP is refused with an explanation instead of hanging at 0:00.</li>
+          <li>Play after a DAC was unplugged, after launch or after switching output resumes where the track stopped, not from the start.</li>
+          <li>The highlighted track follows playback from one track to the next.</li>
+          <li>File → Export Albums for Ark… saves your album list, with a preview first.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.10/RubisMusic-0.11.10.dmg"
+        sparkle:edSignature="ja1gKJEJPBrL7PdPm5BKU+2skXm8xXZp8lOQwgEn3LTKipYzzpavhUEFmiU5JxBVt1+cSmWqP1b/bL0ruqXUCw=="
+        length="12920460"
+        type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.11.9</title>
       <pubDate>Sun, 29 Nov 2026 21:42:02 +0200</pubDate>
       <sparkle:version>40</sparkle:version>
