@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Rubis Music release feed</description>
     <language>en</language>
     <item>
+      <title>0.11.11</title>
+      <pubDate>Mon, 21 Dec 2026 19:52:27 +0200</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.11.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul>
+          <li>Volume keys change the DAC's own volume while Rubis plays through it in exclusive mode (turn on “Media and volume keys” in Settings). With no hardware volume on the device the keys stay with macOS.</li>
+          <li>A double click plays the track even if the mouse moved a little on the first press.</li>
+          <li>Multi-disc albums show disc titles when the files carry a DISCSUBTITLE tag.</li>
+          <li>The update feed is signed, and the app accepts only a signed feed.</li>
+          <li>Check It Yourself in the app menu: what the app claims, how to verify it, and what it does not promise.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.11/RubisMusic-0.11.11.dmg" sparkle:edSignature="/6UnTNrPHnh+ERlGd0f7KO+YyvC40sNY6vUq5KmdokL1rjlwnB3jvfdlm5Jd506CERzIinf8i5vxV1QZ30T4AQ==" length="12928909" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.11.10</title>
       <pubDate>Sat, 12 Dec 2026 17:14:55 +0200</pubDate>
       <sparkle:version>41</sparkle:version>
@@ -611,6 +628,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +XdECJmw5ePSt/i+5qISHUZhNIgbtc0ZTy4QUFbM3UALdIfufdn7gv3vCTLeUTU4HprA2gj31YDK0xBC8MBOAQ==
-length: 43606
+edSignature: Fj3xQtkUcO8FXWgWP4KeC5KxLUfvzN7oEs6fwGdHlhNouhXZxYh0a6wV/WeuDiLgH5sgfswfOkuAukSEwG0dDg==
+length: 44890
 -->
