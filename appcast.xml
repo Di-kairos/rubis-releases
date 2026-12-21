@@ -1,5 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Rubis Music</title>
     <link>https://raw.githubusercontent.com/Di-kairos/rubis-releases/main/appcast.xml</link>
@@ -20,11 +21,7 @@
           <li>File → Export Albums for Ark… saves your album list, with a preview first.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.10/RubisMusic-0.11.10.dmg"
-        sparkle:edSignature="ja1gKJEJPBrL7PdPm5BKU+2skXm8xXZp8lOQwgEn3LTKipYzzpavhUEFmiU5JxBVt1+cSmWqP1b/bL0ruqXUCw=="
-        length="12920460"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.10/RubisMusic-0.11.10.dmg" sparkle:edSignature="ja1gKJEJPBrL7PdPm5BKU+2skXm8xXZp8lOQwgEn3LTKipYzzpavhUEFmiU5JxBVt1+cSmWqP1b/bL0ruqXUCw==" length="12920460" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.9</title>
@@ -44,11 +41,7 @@
           <li>Stopping while playback is starting no longer leaves the DAC locked.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.9/RubisMusic-0.11.9.dmg"
-        sparkle:edSignature="0xP2MJ2OTtgSGdbbzl1tAt4Ps8aqNeZ03Uaf5ELhrZqxV2J/C/kPV369D42SYzdJacyznQrWi6VbSdRCTCg0Cg=="
-        length="12644245"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.9/RubisMusic-0.11.9.dmg" sparkle:edSignature="0xP2MJ2OTtgSGdbbzl1tAt4Ps8aqNeZ03Uaf5ELhrZqxV2J/C/kPV369D42SYzdJacyznQrWi6VbSdRCTCg0Cg==" length="12644245" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.8</title>
@@ -61,11 +54,7 @@
           <li>A compilation in one folder shows as one album, even when its files carry no Album Artist or Compilation tag. Rescan once to merge albums that were already split.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.8/RubisMusic-0.11.8.dmg"
-        sparkle:edSignature="zh4rRi7527ariMtHjFxprZZgWaHze0WKq7Qr7hdeGir0qw7CuiGBsMx3XegZWzMbHbZtw+iU5Bl9l3aUtt/0DA=="
-        length="12619641"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.8/RubisMusic-0.11.8.dmg" sparkle:edSignature="zh4rRi7527ariMtHjFxprZZgWaHze0WKq7Qr7hdeGir0qw7CuiGBsMx3XegZWzMbHbZtw+iU5Bl9l3aUtt/0DA==" length="12619641" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.7</title>
@@ -79,11 +68,7 @@
           <li>A click anywhere inside the search field focuses it, not only a click on the text.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.7/RubisMusic-0.11.7.dmg"
-        sparkle:edSignature="JiLNZub7lPkniMIzeR/vL4Hn4vVff1lanMySaBnAbKM2IoJkl36s1mLQdQxPW4uotQuPqSdyao144mFtWOJ+AQ=="
-        length="12874036"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.7/RubisMusic-0.11.7.dmg" sparkle:edSignature="JiLNZub7lPkniMIzeR/vL4Hn4vVff1lanMySaBnAbKM2IoJkl36s1mLQdQxPW4uotQuPqSdyao144mFtWOJ+AQ==" length="12874036" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.6</title>
@@ -97,11 +82,7 @@
           <li>Settings › Audio shows an unplugged DAC as "not connected" instead of an empty Output device field.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.6/RubisMusic-0.11.6.dmg"
-        sparkle:edSignature="b5l3awManrXkrP0u75t3GBtHM048x6IH9XgWU3OeSEfhVxx5Q0qg7kjS5DSCvKBk6GIxx0jjg1sxUBDjo0GuAQ=="
-        length="12869311"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.6/RubisMusic-0.11.6.dmg" sparkle:edSignature="b5l3awManrXkrP0u75t3GBtHM048x6IH9XgWU3OeSEfhVxx5Q0qg7kjS5DSCvKBk6GIxx0jjg1sxUBDjo0GuAQ==" length="12869311" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.5</title>
@@ -115,11 +96,7 @@
           <li>The signal path popover shows long values in full instead of cutting them off.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.5/RubisMusic-0.11.5.dmg"
-        sparkle:edSignature="9uT72NedhQykdpGu8d8Jr+gV1B8Z+sbb+ZfN89StOlhfvzlchu5ie3+7yzTNc14Pnwhg6QU78pvARaY56wGyDQ=="
-        length="12873267"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.5/RubisMusic-0.11.5.dmg" sparkle:edSignature="9uT72NedhQykdpGu8d8Jr+gV1B8Z+sbb+ZfN89StOlhfvzlchu5ie3+7yzTNc14Pnwhg6QU78pvARaY56wGyDQ==" length="12873267" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.4</title>
@@ -138,11 +115,7 @@
           <li>Settings › Audio shows the device card in full.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.4/RubisMusic-0.11.4.dmg"
-        sparkle:edSignature="TeqMC0U60eqRGDl+DNz747QBeyyi49gbWRrXcJ90NgV5hJ4DmV7fqZQ2+MFzGY+InK+v/XZmE56NUgTXSEOiCw=="
-        length="12794847"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.4/RubisMusic-0.11.4.dmg" sparkle:edSignature="TeqMC0U60eqRGDl+DNz747QBeyyi49gbWRrXcJ90NgV5hJ4DmV7fqZQ2+MFzGY+InK+v/XZmE56NUgTXSEOiCw==" length="12794847" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.3</title>
@@ -156,11 +129,7 @@
           <li>The bit-perfect checker shipped inside the app is the current build again: at 192 kHz its capture no longer reports a silence that was not there.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.3/RubisMusic-0.11.3.dmg"
-        sparkle:edSignature="cw81rhGD9ktu16a7Wg8AakwknMKscyn31/NSw87itIWM8uZPc/karAA8hXwb0tmzf7UCfBlhrmdyArDUEtAECg=="
-        length="12820411"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.3/RubisMusic-0.11.3.dmg" sparkle:edSignature="cw81rhGD9ktu16a7Wg8AakwknMKscyn31/NSw87itIWM8uZPc/karAA8hXwb0tmzf7UCfBlhrmdyArDUEtAECg==" length="12820411" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.2</title>
@@ -174,11 +143,7 @@
           <li>In an album and in a playlist, click, ⌘-click and ⇧-click select several tracks at once; the context menu acts on the whole selection, and a double-click or Return plays from the topmost selected track.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.2/RubisMusic-0.11.2.dmg"
-        sparkle:edSignature="U+dXk7whCL5Z94cBm6uKCBaFl7q6c3xohC5eTawsGcbqOuKbADt45BeA9vqsJnEhuN8n8RIJ5Xavs3CPeXXNBw=="
-        length="12839245"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.2/RubisMusic-0.11.2.dmg" sparkle:edSignature="U+dXk7whCL5Z94cBm6uKCBaFl7q6c3xohC5eTawsGcbqOuKbADt45BeA9vqsJnEhuN8n8RIJ5Xavs3CPeXXNBw==" length="12839245" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.1</title>
@@ -192,11 +157,7 @@
           <li>In Tracks, click, ⌘-click and ⇧-click select rows again; double-click plays.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.1/RubisMusic-0.11.1.dmg"
-        sparkle:edSignature="OP0Ij9jVadY+RBeQS78uJXSakapXaTcjlVYqMNwARYjYW82tH3b/6K5flQuFe/88ARvc8dhgr94fmvFpOM5NBQ=="
-        length="12741476"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.1/RubisMusic-0.11.1.dmg" sparkle:edSignature="OP0Ij9jVadY+RBeQS78uJXSakapXaTcjlVYqMNwARYjYW82tH3b/6K5flQuFe/88ARvc8dhgr94fmvFpOM5NBQ==" length="12741476" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.11.0</title>
@@ -217,11 +178,7 @@
           <li>Arrow keys browse the album shelf when it has focus.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.0/RubisMusic-0.11.0.dmg"
-        sparkle:edSignature="6jcS08LVsY/mErljAxTh9ryTTJigZd4CX64VNegYJW3PavaLgqlQirxHpHoGnuXANHbBUQcu3yvWhCnASxhhAg=="
-        length="12780332"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.11.0/RubisMusic-0.11.0.dmg" sparkle:edSignature="6jcS08LVsY/mErljAxTh9ryTTJigZd4CX64VNegYJW3PavaLgqlQirxHpHoGnuXANHbBUQcu3yvWhCnASxhhAg==" length="12780332" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.10.2</title>
@@ -235,11 +192,7 @@
           <li>An album already in your library without a cover gets one on the next scan, even though its files never changed. Press Rescan on the source once.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.10.2/RubisMusic-0.10.2.dmg"
-        sparkle:edSignature="5rgp2O+dqu3JdMMmsUMzHMeJW6k7d+VqDwmYt1oAM2SAyR4+0XPTj2vk1DwZIX+1IwUsfKZiM23DUsa6Kh8cBA=="
-        length="12627971"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.10.2/RubisMusic-0.10.2.dmg" sparkle:edSignature="5rgp2O+dqu3JdMMmsUMzHMeJW6k7d+VqDwmYt1oAM2SAyR4+0XPTj2vk1DwZIX+1IwUsfKZiM23DUsa6Kh8cBA==" length="12627971" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.10.1</title>
@@ -253,11 +206,7 @@
           <li>The sheet is now matched to the audio by base name, a track survives the FILE boundary, and a sheet with nothing to cut still gives the album its title, artist, year and track names. Press Rescan on the source once.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.10.1/RubisMusic-0.10.1.dmg"
-        sparkle:edSignature="f0nVCvxPwwN1Vt7NEKMGkkDCWYlvEXj6R9XVQvH8mPx3/HJwR7gYH9BGmi5IoqKuFI5QFciHk00Mw6KyhCLHBg=="
-        length="12558619"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.10.1/RubisMusic-0.10.1.dmg" sparkle:edSignature="f0nVCvxPwwN1Vt7NEKMGkkDCWYlvEXj6R9XVQvH8mPx3/HJwR7gYH9BGmi5IoqKuFI5QFciHk00Mw6KyhCLHBg==" length="12558619" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.10.0</title>
@@ -274,11 +223,7 @@
           <li>Rubis is now MIT-licensed, and the source repository is public.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.10.0/RubisMusic-0.10.0.dmg"
-        sparkle:edSignature="6NA2NhUd4gcQpRq/iI/1s8M7P+xPshOgerrgK5Z/9Du7ay5TznlSJGOVXwpfJfZ16+GA6XFmyvLyskRQ8NtAAQ=="
-        length="12615390"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.10.0/RubisMusic-0.10.0.dmg" sparkle:edSignature="6NA2NhUd4gcQpRq/iI/1s8M7P+xPshOgerrgK5Z/9Du7ay5TznlSJGOVXwpfJfZ16+GA6XFmyvLyskRQ8NtAAQ==" length="12615390" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.9.0</title>
@@ -295,11 +240,7 @@
           <li>The network panel no longer logs a successful "no update available" check as a failure.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.9.0/RubisMusic-0.9.0.dmg"
-        sparkle:edSignature="eQD6XMyNWKmVA8uw9C22NmgepbnuM97jrAfAFSGN/67o+rWqDX1P3hJAwhj8G+djebsHnkbVqYE+kWCb065bCQ=="
-        length="10889631"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.9.0/RubisMusic-0.9.0.dmg" sparkle:edSignature="eQD6XMyNWKmVA8uw9C22NmgepbnuM97jrAfAFSGN/67o+rWqDX1P3hJAwhj8G+djebsHnkbVqYE+kWCb065bCQ==" length="10889631" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.9</title>
@@ -318,11 +259,7 @@
           <li>Layout: Now Playing stays readable in a small window, Albums sizes the showcase to the window, Tracks hides columns instead of truncating them.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.9/RubisMusic-0.8.9.dmg"
-        sparkle:edSignature="H50NiUWhZ+0POhvzn8JOWybN2EySajiGk+M18ehtCmZNfeyWBZHotV8mKC3JOuheOZ8+F8Tn9R5ZL9nxLrSLDQ=="
-        length="10722164"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.9/RubisMusic-0.8.9.dmg" sparkle:edSignature="H50NiUWhZ+0POhvzn8JOWybN2EySajiGk+M18ehtCmZNfeyWBZHotV8mKC3JOuheOZ8+F8Tn9R5ZL9nxLrSLDQ==" length="10722164" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.8</title>
@@ -336,11 +273,7 @@
           <li>Moving an album from one source folder to another now moves it. It used to arrive in the new folder while a dimmed, unplayable copy stayed behind in the old one.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.8/RubisMusic-0.8.8.dmg"
-        sparkle:edSignature="oJS1Hsl5RnzcxGgc3KUHw7kj0jN0lYECGq+8SAF7im1wexCFDzRRL3oO27b9ubGiJnKoXFhgsvZOA4B0+FJwCw=="
-        length="10571542"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.8/RubisMusic-0.8.8.dmg" sparkle:edSignature="oJS1Hsl5RnzcxGgc3KUHw7kj0jN0lYECGq+8SAF7im1wexCFDzRRL3oO27b9ubGiJnKoXFhgsvZOA4B0+FJwCw==" length="10571542" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.7</title>
@@ -353,11 +286,7 @@
           <li>The player's appearance is now yours to set: Settings → General → Appearance keeps Rubis light or dark whatever macOS itself is doing, or follows the system as before.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.7/RubisMusic-0.8.7.dmg"
-        sparkle:edSignature="WOr5zJz1ahahzu4aXCG9jmKjcuNHlwk/mmh3m3mhFgAeYIJgAMbjzSztBgLaG5jycA49mZUjfAYhfnTF52KkBw=="
-        length="10370570"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.7/RubisMusic-0.8.7.dmg" sparkle:edSignature="WOr5zJz1ahahzu4aXCG9jmKjcuNHlwk/mmh3m3mhFgAeYIJgAMbjzSztBgLaG5jycA49mZUjfAYhfnTF52KkBw==" length="10370570" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.6</title>
@@ -371,11 +300,7 @@
           <li>While a note is being written the panel says so, instead of sitting empty as if the app had frozen.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.6/RubisMusic-0.8.6.dmg"
-        sparkle:edSignature="9rNiHgM1RsJta5weFw5YRQA2MPkPen+4fNVuH6SFm5xFg7b3oOU8UoSx60YZQ5ErS8cFN725s7t+EX0Vu/kMBQ=="
-        length="10369584"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.6/RubisMusic-0.8.6.dmg" sparkle:edSignature="9rNiHgM1RsJta5weFw5YRQA2MPkPen+4fNVuH6SFm5xFg7b3oOU8UoSx60YZQ5ErS8cFN725s7t+EX0Vu/kMBQ==" length="10369584" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.5</title>
@@ -389,11 +314,7 @@
           <li>The keychain password prompt for your API keys is gone for good — the signature is stable and no longer self-issued.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.5/RubisMusic-0.8.5.dmg"
-        sparkle:edSignature="kcbZvybgSGtkmZEQWQUJh1ccOitflbXCqMg5gPK5V+71vVvfClTnZE8ovmuvbIQRJcmfDdOeIkqqv4oCG6jVCg=="
-        length="10360877"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.5/RubisMusic-0.8.5.dmg" sparkle:edSignature="kcbZvybgSGtkmZEQWQUJh1ccOitflbXCqMg5gPK5V+71vVvfClTnZE8ovmuvbIQRJcmfDdOeIkqqv4oCG6jVCg==" length="10360877" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.4</title>
@@ -410,11 +331,7 @@
           <li>Fixed: the keychain password dialog kept returning because reading a key rewrote it and threw away your “Always Allow”.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.4/RubisMusic-0.8.4.dmg"
-        sparkle:edSignature="1apZ//WdRrWnE0Y5z6d+Kvi5X98iLUXT3TN/aVNQiXNQj20Sv6vtHD9UsadcWVh3tl/s9Vi82RbGV3OYq8yJAw=="
-        length="10239600"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.4/RubisMusic-0.8.4.dmg" sparkle:edSignature="1apZ//WdRrWnE0Y5z6d+Kvi5X98iLUXT3TN/aVNQiXNQj20Sv6vtHD9UsadcWVh3tl/s9Vi82RbGV3OYq8yJAw==" length="10239600" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.3</title>
@@ -428,11 +345,7 @@
           <li>The album shelf now shows a scroll bar and steps with ← → arrow keys (click a cover first).</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.3/RubisMusic-0.8.3.dmg"
-        sparkle:edSignature="vO1dlMgyAZAY9k76HmJxsh5w4/r/SpgYsxQv+xbITbPkJJgxGgqdw3W+YQ38Qhp3rfYkz3eyB9tvt4Kz1uTJCQ=="
-        length="10290363"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.3/RubisMusic-0.8.3.dmg" sparkle:edSignature="vO1dlMgyAZAY9k76HmJxsh5w4/r/SpgYsxQv+xbITbPkJJgxGgqdw3W+YQ38Qhp3rfYkz3eyB9tvt4Kz1uTJCQ==" length="10290363" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.2</title>
@@ -445,11 +358,7 @@
           <li>Final signing change. After this update, approve keychain access once with “Always Allow” — future updates will never ask again.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.2/RubisMusic-0.8.2.dmg"
-        sparkle:edSignature="1PLdCrM0Ujt1Kzwg8gBe/cCdDDph2yl2l8lZCRl/CdiS8olTL0k2V4D4HD4fJPIqnNNgBstsMlafVlp1vGTqDA=="
-        length="10366045"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.2/RubisMusic-0.8.2.dmg" sparkle:edSignature="1PLdCrM0Ujt1Kzwg8gBe/cCdDDph2yl2l8lZCRl/CdiS8olTL0k2V4D4HD4fJPIqnNNgBstsMlafVlp1vGTqDA==" length="10366045" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.1</title>
@@ -463,11 +372,7 @@
           <li>The app is now signed with a stable identity — after one more keychain approval, updates will stop asking for it.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.1/RubisMusic-0.8.1.dmg"
-        sparkle:edSignature="F464aSkE6immjZcj0hXwFd97zU6CzkUQ3kkIkP61OpP65ASEIXRrKgrp6Jd34dmCmGKMJ+eNzOujmex8U1+hCg=="
-        length="10365661"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.1/RubisMusic-0.8.1.dmg" sparkle:edSignature="F464aSkE6immjZcj0hXwFd97zU6CzkUQ3kkIkP61OpP65ASEIXRrKgrp6Jd34dmCmGKMJ+eNzOujmex8U1+hCg==" length="10365661" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.8.0</title>
@@ -481,11 +386,7 @@
           <li>Album notes: choose the writer — Claude or DeepSeek (Settings → General), each with its own API key.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.0/RubisMusic-0.8.0.dmg"
-        sparkle:edSignature="Kttn393O9BQbMz+MYv8ov4yR1kVHm8h5Vzq1CNUXHWaHBQFz0S0aq4h7dr0cAZI0YXypR3UAwV9TZcP1vUF7CA=="
-        length="10267893"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.8.0/RubisMusic-0.8.0.dmg" sparkle:edSignature="Kttn393O9BQbMz+MYv8ov4yR1kVHm8h5Vzq1CNUXHWaHBQFz0S0aq4h7dr0cAZI0YXypR3UAwV9TZcP1vUF7CA==" length="10267893" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.7.2</title>
@@ -498,11 +399,7 @@
           <li>Liner notes now flow full-width right under the track list in Now Playing, scrolling with it — like notes on the back of a sleeve.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.7.2/RubisMusic-0.7.2.dmg"
-        sparkle:edSignature="HUe5r5EbVUHyCcSx+Sf/oHne8LmRfmegxKVPqco2N0AUL+XXR48+zhFGPpY5niiUDHiWFhY5Oc1Qr7IC7rmTBQ=="
-        length="10319481"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.7.2/RubisMusic-0.7.2.dmg" sparkle:edSignature="HUe5r5EbVUHyCcSx+Sf/oHne8LmRfmegxKVPqco2N0AUL+XXR48+zhFGPpY5niiUDHiWFhY5Oc1Qr7IC7rmTBQ==" length="10319481" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.7.1</title>
@@ -516,11 +413,7 @@
           <li>Fixed: stray markdown asterisks in Claude-written notes.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.7.1/RubisMusic-0.7.1.dmg"
-        sparkle:edSignature="N1Nx1t8HSo+H7dYSQswtWBfzGha/SLXa+dWSB698VypP/KOVoM/qCvUqdh1gdFNEKQ1q8Axs5TjfI4UYdoHgCg=="
-        length="10318964"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.7.1/RubisMusic-0.7.1.dmg" sparkle:edSignature="N1Nx1t8HSo+H7dYSQswtWBfzGha/SLXa+dWSB698VypP/KOVoM/qCvUqdh1gdFNEKQ1q8Axs5TjfI4UYdoHgCg==" length="10318964" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.7.0</title>
@@ -533,11 +426,7 @@
           <li>Liner notes on the album screen: a short annotation fetched from Wikipedia, or written by Claude when Wikipedia has nothing. Opt-in: Settings &gt; General &gt; Album notes (paste a Claude API key for the fallback). Fetched once per album, cached forever, source always credited.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.7.0/RubisMusic-0.7.0.dmg"
-        sparkle:edSignature="0AlpjWd5ZraDkf+76m3SsVJ4Nh6CeRE5JMlCcAS18xQFwC2B9+z68GXnvm6m2vYMFhy//niYvJOPWZAlBs6lAA=="
-        length="10322621"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.7.0/RubisMusic-0.7.0.dmg" sparkle:edSignature="0AlpjWd5ZraDkf+76m3SsVJ4Nh6CeRE5JMlCcAS18xQFwC2B9+z68GXnvm6m2vYMFhy//niYvJOPWZAlBs6lAA==" length="10322621" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.6.1</title>
@@ -551,11 +440,7 @@
           <li>Fixed: an empty album row from a scan no longer shows up as an anonymous tile on the shelf.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.6.1/RubisMusic-0.6.1.dmg"
-        sparkle:edSignature="8jYO6+Yep1RqREARPqPZvaVNoG7RRln7vgqH2IKtaqp98T9VbLxoyxf46qyVqyUWjHpPHPWMNTCiXvHubhKuCg=="
-        length="10283231"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.6.1/RubisMusic-0.6.1.dmg" sparkle:edSignature="8jYO6+Yep1RqREARPqPZvaVNoG7RRln7vgqH2IKtaqp98T9VbLxoyxf46qyVqyUWjHpPHPWMNTCiXvHubhKuCg==" length="10283231" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.6.0</title>
@@ -568,11 +453,7 @@
           <li>New design language, part 3 — "showcase": Albums is now a full-window display case. The featured album sits large under a display light with its track list; the rest of the collection lives on a shelf below. Click a cover to feature it, double-click to play.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.6.0/RubisMusic-0.6.0.dmg"
-        sparkle:edSignature="NAa+3+dxzaq/jK58MktpwJj7qgy1UkFDowNbACzVfcBZaBHCywbzA3LMkkkYiZJO79JLrCJvLCfnaGQgr2ySDA=="
-        length="10283808"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.6.0/RubisMusic-0.6.0.dmg" sparkle:edSignature="NAa+3+dxzaq/jK58MktpwJj7qgy1UkFDowNbACzVfcBZaBHCywbzA3LMkkkYiZJO79JLrCJvLCfnaGQgr2ySDA==" length="10283808" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.5.0</title>
@@ -586,11 +467,7 @@
           <li>Fixed: the sources list in Settings now scrolls with many folders.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.5.0/RubisMusic-0.5.0.dmg"
-        sparkle:edSignature="g8FHszQLn+CF51cfdViU5rNNtjHsMN48AeX+kwPSeRPdJjWOjgQQfOMb/kGMsH2PwPGz8g1mS2NJgZpGaJecDA=="
-        length="10253536"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.5.0/RubisMusic-0.5.0.dmg" sparkle:edSignature="g8FHszQLn+CF51cfdViU5rNNtjHsMN48AeX+kwPSeRPdJjWOjgQQfOMb/kGMsH2PwPGz8g1mS2NJgZpGaJecDA==" length="10253536" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.4.0</title>
@@ -604,11 +481,7 @@
           <li>Now Playing speaks the same language.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.4.0/RubisMusic-0.4.0.dmg"
-        sparkle:edSignature="kbOj2HTHJrTf638FnP1jEeOVtR5JfuAuyejaE19c+QmU0Rdorl8P8xHPFP4//7HH7qhOzbAmi8T5+Jh8e79hDw=="
-        length="10249986"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.4.0/RubisMusic-0.4.0.dmg" sparkle:edSignature="kbOj2HTHJrTf638FnP1jEeOVtR5JfuAuyejaE19c+QmU0Rdorl8P8xHPFP4//7HH7qhOzbAmi8T5+Jh8e79hDw==" length="10249986" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.3.6</title>
@@ -622,11 +495,7 @@
           <li>Album screen: a single quiet outlined Play button; the duplicate Shuffle is gone.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.6/RubisMusic-0.3.6.dmg"
-        sparkle:edSignature="tusvL6RSHGHzIu7dmLlV8m0tQDdck/UniUq13LAJJVAZUxbqDw6v3jhodgKRfAb7SZNWxx+WMsK7eghqCv3vAQ=="
-        length="10223210"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.6/RubisMusic-0.3.6.dmg" sparkle:edSignature="tusvL6RSHGHzIu7dmLlV8m0tQDdck/UniUq13LAJJVAZUxbqDw6v3jhodgKRfAb7SZNWxx+WMsK7eghqCv3vAQ==" length="10223210" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.3.5</title>
@@ -639,11 +508,7 @@
           <li>New app icon: ruby with a waveform on a light background — no more gloomy Dock.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.5/RubisMusic-0.3.5.dmg"
-        sparkle:edSignature="NZA0RrxAqCjsnDeRsOw1dCsjtiM6QTym6WUd7zqr9EWrGCXKP65TDmUXEGcfhqhgLaxXcnrlQBuq97c1zNksCA=="
-        length="10218671"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.5/RubisMusic-0.3.5.dmg" sparkle:edSignature="NZA0RrxAqCjsnDeRsOw1dCsjtiM6QTym6WUd7zqr9EWrGCXKP65TDmUXEGcfhqhgLaxXcnrlQBuq97c1zNksCA==" length="10218671" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.3.4</title>
@@ -656,11 +521,7 @@
           <li>Now Playing is now a full-window focused screen: large cover of the playing album on the left, the queue on the right.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.4/RubisMusic-0.3.4.dmg"
-        sparkle:edSignature="DF1bljKjUJ8jLwmGjh20FkTzhBD8tJcp/Z2UMF2Zw/IH7NpkmUUtcGBFxnXnkxmXwO1yDJfKNuzNy6wRzJAMBA=="
-        length="11045085"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.4/RubisMusic-0.3.4.dmg" sparkle:edSignature="DF1bljKjUJ8jLwmGjh20FkTzhBD8tJcp/Z2UMF2Zw/IH7NpkmUUtcGBFxnXnkxmXwO1yDJfKNuzNy6wRzJAMBA==" length="11045085" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.3.3</title>
@@ -675,11 +536,7 @@
           <li>Clicking a source in the sidebar opens Albums.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.3/RubisMusic-0.3.3.dmg"
-        sparkle:edSignature="fdM8CVebegz9kQDy34xnN9KNHgjwcoBcTLw62JbNZKFxfJvGhS8Avnp+Pyj8F3h35Z0jceGFJYoDnwQkztGFAQ=="
-        length="11038500"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.3/RubisMusic-0.3.3.dmg" sparkle:edSignature="fdM8CVebegz9kQDy34xnN9KNHgjwcoBcTLw62JbNZKFxfJvGhS8Avnp+Pyj8F3h35Z0jceGFJYoDnwQkztGFAQ==" length="11038500" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.3.2</title>
@@ -694,11 +551,7 @@
           <li>Volume slider now uses the app accent color instead of system blue.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.2/RubisMusic-0.3.2.dmg"
-        sparkle:edSignature="2ZedS3eWVXxk6hLev5eaTtNOe9/R0Q78rw0Hk41tEsLDyKdidy70at2tn2Myzs5TXnJp9B8+1hu71xpluZeFDA=="
-        length="11023268"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.2/RubisMusic-0.3.2.dmg" sparkle:edSignature="2ZedS3eWVXxk6hLev5eaTtNOe9/R0Q78rw0Hk41tEsLDyKdidy70at2tn2Myzs5TXnJp9B8+1hu71xpluZeFDA==" length="11023268" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.3.1</title>
@@ -711,11 +564,7 @@
           <li>Fixed: adding many folders as sources broke the window layout and could crash the app. The sidebar sources list now scrolls.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.1/RubisMusic-0.3.1.dmg"
-        sparkle:edSignature="FudKKSXjWvrdDYiWrxinbsjE7uf9l0wl+qqe4M4AaoIQIXjVuFoO8UjKUVANH8HxZH6g7u1Cji0nfVQpImuvAQ=="
-        length="10833193"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.1/RubisMusic-0.3.1.dmg" sparkle:edSignature="FudKKSXjWvrdDYiWrxinbsjE7uf9l0wl+qqe4M4AaoIQIXjVuFoO8UjKUVANH8HxZH6g7u1Cji0nfVQpImuvAQ==" length="10833193" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.3.0</title>
@@ -733,11 +582,7 @@
           <li>Fixed: album screen no longer collapses in a narrow detail column.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.0/RubisMusic-0.3.0.dmg"
-        sparkle:edSignature="EwGvzmMgdeJ/saARGbMSn2a0aJ9yQ8WmQAyzNwBmWUEgMTY08C4fe/aqQ9BSGazosw3rqjH4ybKJrv4ZE+P1Cw=="
-        length="10860567"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.3.0/RubisMusic-0.3.0.dmg" sparkle:edSignature="EwGvzmMgdeJ/saARGbMSn2a0aJ9yQ8WmQAyzNwBmWUEgMTY08C4fe/aqQ9BSGazosw3rqjH4ybKJrv4ZE+P1Cw==" length="10860567" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.2.1</title>
@@ -754,11 +599,7 @@
           <li>Large libraries load and sort off the main thread, so the window no longer freezes.</li>
         </ul>
       ]]></description>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.2.1/RubisMusic-0.2.1.dmg"
-        sparkle:edSignature="INGj5qQRk7pNYajENQnJCFxjajUItdFINcLU7fSOoRKwNxHmj9i31J9A6toIXUG0eCcY9SWlYgaxlVMYZQ/cBg=="
-        length="10980376"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.2.1/RubisMusic-0.2.1.dmg" sparkle:edSignature="INGj5qQRk7pNYajENQnJCFxjajUItdFINcLU7fSOoRKwNxHmj9i31J9A6toIXUG0eCcY9SWlYgaxlVMYZQ/cBg==" length="10980376" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>0.2.0</title>
@@ -766,11 +607,10 @@
       <sparkle:version>1</sparkle:version>
       <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.2.0/RubisMusic-0.2.0.dmg"
-        sparkle:edSignature="gD4w7lnoIB1ta25y453S7gntlw0VIoT+V5SZThzWC+H29NjTBhLx4oByh9vg73AHOKD24WMmIZAHFIPTfKQuBg=="
-        length="10853148"
-        type="application/octet-stream"/>
+      <enclosure url="https://github.com/Di-kairos/rubis-releases/releases/download/v0.2.0/RubisMusic-0.2.0.dmg" sparkle:edSignature="gD4w7lnoIB1ta25y453S7gntlw0VIoT+V5SZThzWC+H29NjTBhLx4oByh9vg73AHOKD24WMmIZAHFIPTfKQuBg==" length="10853148" type="application/octet-stream"></enclosure>
     </item>
   </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: +XdECJmw5ePSt/i+5qISHUZhNIgbtc0ZTy4QUFbM3UALdIfufdn7gv3vCTLeUTU4HprA2gj31YDK0xBC8MBOAQ==
+length: 43606
+-->
